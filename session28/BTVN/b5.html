@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        function checkCondition(condition, callback) {
+            setTimeout(() => {
+                callback(condition);
+            }, 1000); 
+        }
+        checkCondition(true, (result) => {
+            console.log("Kết quả điều kiện:", result ? "Điều kiện đúng" : "Điều kiện sai");
+        });
+        checkCondition(false, (result) => {
+            console.log("Kết quả điều kiện:", result ? "Điều kiện đúng" : "Điều kiện sai");
+        });
+    </script>
+</body>
+
+</html>

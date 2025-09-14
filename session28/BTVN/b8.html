@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        function myFilter(array, searchValue, callback) {
+            const result = [];
+            for (let i = 0; i < array.length; i++) {
+                if (callback(array[i], searchValue, i, array)) {
+                    result.push(array[i]);
+                }
+            }
+            console.log("Mảng gốc:", array);
+            return result;
+        }
+        const arr = [1, 2, 3, 4, 5, 6];
+        let found = myFilter(arr, 3, (element, value) => element === value);
+        console.log("Kết quả tìm thấy:", found);
+        let notFound = myFilter(arr, 10, (element, value) => element === value);
+        console.log("Kết quả tìm thấy:", notFound);
+
+    </script>
+</body>
+
+</html>

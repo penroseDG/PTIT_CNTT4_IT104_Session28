@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <script>
+    function processArray(arr, callback) {
+      for (let i = 0; i < arr.length; i++) {
+        setTimeout(() => {
+          callback(arr[i]);
+        }, (i + 1) * 1000);
+      }
+    }
+    function printNumber(num) {
+      console.log(num);
+    }
+    const numbers = [10, 20, 30, 40, 50];
+    processArray(numbers, printNumber);
+  </script>
+</body>
+
+</html>

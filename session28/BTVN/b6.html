@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        function Task1(callback) {
+            setTimeout(() => {
+                callback();
+                console.log(` lấy dữ liệu API 1 thành công `);
+            }, 1000)
+        }
+        function Task2(callback) {
+            setTimeout(() => {
+                callback();
+                console.log(` lấy dữ liệu API 2 thành công `);
+            }, 1000)
+        }
+        function Task3() {
+            setTimeout(() => {
+                console.log(` lấy dữ liệu API 3 thành công `);
+                console.log(` lấy tất cả dữ liệu thành vong  `);
+            }, 1000)
+        }
+        function runAllTime() {
+            Task1(() => {
+                Task2(() => {
+                    Task3();
+                })
+            })
+        }
+        runAllTime();
+    </script>
+</body>
+
+</html>

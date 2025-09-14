@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function caculate(a,b,c) {
+            let res = a+b ; 
+            c(res);
+        }
+        function callbackCaculate(res){
+            console.log(`kết quả của phép toán là  :${res}` );
+        }
+        let a = +prompt("mời nhập số thứ nhất ");
+        let b = +prompt("mời nhập số thứ hai ");
+        caculate(a,b,callbackCaculate);
+    </script>
+</body>
+</html>
